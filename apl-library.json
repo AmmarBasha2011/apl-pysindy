@@ -1,0 +1,20 @@
+{
+  "name": "pysindy",
+  "package": "pysindy",
+  "version": "1.0.0",
+  "title": "مكتبة pysindy للغة APL",
+  "description": "مكتبة pysindy للغة APL. كلمات عربية للغة APL تلف حزمة pysindy.",
+  "entry": "pysindy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pysindy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pysindy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pysindy"
+}
